@@ -1,30 +1,29 @@
-import java.time.LocalDate;
+import java.util.ArrayList;
 
-public class Товар {
-    private String название;
-    private LocalDate датаПроизводства;
-    private String производитель;
-    private String странаПроисхождения;
-    private double цена;
-    private boolean забронирован;
+class Product {
+    private String name;
+    private String productionDate;
+    private String manufacturer;
+    private String countryOfOrigin;
+    private double price;
+    private boolean isReserved;
 
-    public Товар(String название, LocalDate датаПроизводства, String производитель,
-                 String странаПроисхождения, double цена, boolean забронирован) {
-        this.название = название;
-        this.датаПроизводства = датаПроизводства;
-        this.производитель = производитель;
-        this.странаПроисхождения = странаПроисхождения;
-        this.цена = цена;
-        this.забронирован = забронирован;
+    public Product(String name, String productionDate, String manufacturer, String countryOfOrigin, double price, boolean isReserved) {
+        this.name = name;
+        this.productionDate = productionDate;
+        this.manufacturer = manufacturer;
+        this.countryOfOrigin = countryOfOrigin;
+        this.price = price;
+        this.isReserved = isReserved;
     }
 
-    public void вывестиИнформацию() {
-        System.out.println("Название: " + название);
-        System.out.println("Дата производства: " + датаПроизводства);
-        System.out.println("Производитель: " + производитель);
-        System.out.println("Страна происхождения: " + странаПроисхождения);
-        System.out.println("Цена: " + цена + " руб.");
-        System.out.println("Забронирован: " + (забронирован ? "Да" : "Нет"));
+    public void displayInfo() {
+        System.out.println("Название: " + name);
+        System.out.println("Дата производства: " + productionDate);
+        System.out.println("Производитель: " + manufacturer);
+        System.out.println("Страна происхождения: " + countryOfOrigin);
+        System.out.println("Цена: " + price);
+        System.out.println("Забронирован: " + (isReserved ? "Да" : "Нет"));
         System.out.println("---------------------------");
     }
 }
